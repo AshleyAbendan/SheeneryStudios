@@ -2,24 +2,35 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>Sheenery Studios | Portfolio</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Sheenery Studios | Portfolio</title>
+  <meta name="description" content="Portfolio of Sheenery Abendan — Computer Science student at DLSU building web, mobile, and data science projects with clean, intentional design." />
+  <meta name="author" content="Sheenery Abendan" />
+  <meta name="theme-color" content="#d9789f" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Sheenery Studios | Portfolio" />
+  <meta property="og:description" content="Web, mobile, and data science projects by Sheenery Abendan." />
+  <meta property="og:image" content="assets/images/Portrait.JPG" />
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>%E2%9C%A6</text></svg>" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=DM+Sans:wght@400;500;700&family=Caveat:wght@500;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=DM+Sans:wght@400;500;700&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
   <header class="site-header">
     <div class="header-inner">
-      <a href="#home" class="logo">
+      <a href="#home" class="logo" aria-label="Sheenery Studios — home">
         <span class="logo-mark">SS</span>
         <span class="logo-text">Sheenery Studios</span>
       </a>
 
-      <nav class="nav">
+      <nav class="nav" aria-label="Primary">
         <a href="#about">About</a>
         <a href="#projects">Projects</a>
         <a href="#skills">Skills</a>
@@ -49,7 +60,7 @@
 
       <div class="hero-right">
         <div class="hero-photo-card">
-          <img src="images/Portrait.JPG" alt="Sheenery portrait">
+          <img src="assets/images/Portrait.JPG" alt="Sheenery portrait">
         </div>
         <p class="hero-script">Sheenery Studios ✦</p>
       </div>
@@ -87,7 +98,7 @@
     </section>
 
     <section id="projects" class="content-container projects-shell">
-      <div class="section-header section-header-left">
+      <div class="section-header">
         <p class="section-eyebrow">Selected work</p>
         <h2>Projects I’ve built</h2>
         <p class="section-subtitle">
@@ -98,9 +109,9 @@
 
       <div class="project-grid">
         <article class="project-card">
-          <a href="https://drive.google.com/file/d/1j6w3LR2Rzcgrac2e2vV-19qHpoYTqRDa/view?usp=sharing" target="_blank" class="project-link">
+          <a href="https://drive.google.com/file/d/1j6w3LR2Rzcgrac2e2vV-19qHpoYTqRDa/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="project-link">
             <div class="project-media">
-              <img src="images/Project_Budgety.png" alt="Budget Buddy preview">
+              <img loading="lazy" decoding="async" src="assets/images/Project_Budgety.png" alt="Budget Buddy preview">
             </div>
             <div class="project-info">
               <h3>Budget Buddy</h3>
@@ -118,9 +129,9 @@
         </article>
 
         <article class="project-card">
-          <a href="https://ashleyabendan.github.io/alianetan/index.html" target="_blank" class="project-link">
+          <a href="https://ashleyabendan.github.io/alianetan/index.html" target="_blank" rel="noopener noreferrer" class="project-link">
             <div class="project-media">
-              <img src="images/Project_AlianeTan.png" alt="Aliane Tan portfolio preview">
+              <img loading="lazy" decoding="async" src="assets/images/Project_AlianeTan.png" alt="Aliane Tan portfolio preview">
             </div>
             <div class="project-info">
               <h3>Aliane Tan's Portfolio</h3>
@@ -136,9 +147,9 @@
         </article>
 
         <article class="project-card">
-          <a href="https://ccapdev-mco3-48hq.onrender.com/" target="_blank" class="project-link">
+          <a href="https://ccapdev-mco3-48hq.onrender.com/" target="_blank" rel="noopener noreferrer" class="project-link">
             <div class="project-media">
-              <img src="images/Project_CCAPDEV.png" alt="Reservation system preview">
+              <img loading="lazy" decoding="async" src="assets/images/Project_CCAPDEV.png" alt="Reservation system preview">
             </div>
             <div class="project-info">
               <h3>Reservation System</h3>
@@ -154,9 +165,9 @@
         </article>
 
         <article class="project-card">
-          <a href="https://canva.link/8mg5kswpo0bcu5q" target="_blank" class="project-link">
+          <a href="https://canva.link/8mg5kswpo0bcu5q" target="_blank" rel="noopener noreferrer" class="project-link">
             <div class="project-media">
-              <img src="images/Project_DeFlorence.png" alt="De Florence Catering website preview">
+              <img loading="lazy" decoding="async" src="assets/images/Project_DeFlorence.png" alt="De Florence Catering website preview">
             </div>
             <div class="project-info">
               <h3>De Florence Catering System</h3>
@@ -182,7 +193,7 @@
         </p>
 
         <div class="projects-extra-grid">
-          <a href="https://colab.research.google.com/drive/1ruCpqVSPVGue9-bf5F5fIizFs1mlaKu8?usp=drive_open" target="_blank" class="extra-project-link">
+          <a href="https://colab.research.google.com/drive/1ruCpqVSPVGue9-bf5F5fIizFs1mlaKu8?usp=drive_open" target="_blank" rel="noopener noreferrer" class="extra-project-link">
             <article class="extra-project-card">
               <div class="extra-project-accent"></div>
               <h4>Work Hour Sufficiency Prediction</h4>
@@ -194,7 +205,7 @@
             </article>
           </a>
 
-          <a href="https://colab.research.google.com/drive/1WbhtVsuYh-YHltJiVSbpx-9EHGi-7dWL?authuser=1" target="_blank" class="extra-project-link">
+          <a href="https://colab.research.google.com/drive/1WbhtVsuYh-YHltJiVSbpx-9EHGi-7dWL?authuser=1" target="_blank" rel="noopener noreferrer" class="extra-project-link">
             <article class="extra-project-card">
               <div class="extra-project-accent"></div>
               <h4>Customer Segmentation</h4>
@@ -206,7 +217,7 @@
             </article>
           </a>
 
-          <a href="https://colab.research.google.com/drive/1OsSPLCBX4fTAlGcbvXBbZvS3IV13SShi" target="_blank" class="extra-project-link">
+          <a href="https://colab.research.google.com/drive/1OsSPLCBX4fTAlGcbvXBbZvS3IV13SShi" target="_blank" rel="noopener noreferrer" class="extra-project-link">
             <article class="extra-project-card">
               <div class="extra-project-accent"></div>
               <h4>Socioeconomic Classification (FIES 2012)</h4>
@@ -233,21 +244,21 @@
       <div class="skills-layout">
         <div class="skills-panel">
           <div class="skills-strip">
-            <div class="skill-card"><img src="icons/kotlin.svg" alt="Kotlin"><span>Kotlin</span></div>
-            <div class="skill-card"><img src="icons/java.svg" alt="Java"><span>Java</span></div>
-            <div class="skill-card"><img src="icons/python.svg" alt="Python"><span>Python</span></div>
-            <div class="skill-card"><img src="icons/cpp.svg" alt="C++"><span>C++</span></div>
-            <div class="skill-card"><img src="icons/sql.svg" alt="SQL"><span>SQL</span></div>
-            <div class="skill-card"><img src="icons/html.svg" alt="HTML"><span>HTML</span></div>
-            <div class="skill-card"><img src="icons/css.svg" alt="CSS"><span>CSS</span></div>
-            <div class="skill-card"><img src="icons/js.svg" alt="JavaScript"><span>JavaScript</span></div>
-            <div class="skill-card"><img src="icons/androidstudio.svg" alt="Android Studio"><span>Android Studio</span></div>
-            <div class="skill-card"><img src="icons/sqlite.svg" alt="SQLite"><span>SQLite</span></div>
-            <div class="skill-card"><img src="icons/firebase.svg" alt="Firebase"><span>Firebase</span></div>
-            <div class="skill-card"><img src="icons/git.svg" alt="Git"><span>Git</span></div>
-            <div class="skill-card"><img src="icons/github.svg" alt="GitHub"><span>GitHub</span></div>
-            <div class="skill-card"><img src="icons/flask.svg" alt="Flask"><span>Flask</span></div>
-            <div class="skill-card"><img src="icons/fastapi.svg" alt="FastAPI"><span>FastAPI</span></div>
+            <div class="skill-card"><img loading="lazy" decoding="async" src="assets/icons/kotlin.svg" alt="Kotlin"><span>Kotlin</span></div>
+            <div class="skill-card"><img loading="lazy" decoding="async" src="assets/icons/java.svg" alt="Java"><span>Java</span></div>
+            <div class="skill-card"><img loading="lazy" decoding="async" src="assets/icons/python.svg" alt="Python"><span>Python</span></div>
+            <div class="skill-card"><img loading="lazy" decoding="async" src="assets/icons/cpp.svg" alt="C++"><span>C++</span></div>
+            <div class="skill-card"><img loading="lazy" decoding="async" src="assets/icons/sql.svg" alt="SQL"><span>SQL</span></div>
+            <div class="skill-card"><img loading="lazy" decoding="async" src="assets/icons/html.svg" alt="HTML"><span>HTML</span></div>
+            <div class="skill-card"><img loading="lazy" decoding="async" src="assets/icons/css.svg" alt="CSS"><span>CSS</span></div>
+            <div class="skill-card"><img loading="lazy" decoding="async" src="assets/icons/js.svg" alt="JavaScript"><span>JavaScript</span></div>
+            <div class="skill-card"><img loading="lazy" decoding="async" src="assets/icons/androidstudio.svg" alt="Android Studio"><span>Android Studio</span></div>
+            <div class="skill-card"><img loading="lazy" decoding="async" src="assets/icons/sqlite.svg" alt="SQLite"><span>SQLite</span></div>
+            <div class="skill-card"><img loading="lazy" decoding="async" src="assets/icons/firebase.svg" alt="Firebase"><span>Firebase</span></div>
+            <div class="skill-card"><img loading="lazy" decoding="async" src="assets/icons/git.svg" alt="Git"><span>Git</span></div>
+            <div class="skill-card"><img loading="lazy" decoding="async" src="assets/icons/github.svg" alt="GitHub"><span>GitHub</span></div>
+            <div class="skill-card"><img loading="lazy" decoding="async" src="assets/icons/flask.svg" alt="Flask"><span>Flask</span></div>
+            <div class="skill-card"><img loading="lazy" decoding="async" src="assets/icons/fastapi.svg" alt="FastAPI"><span>FastAPI</span></div>
           </div>
         </div>
 
@@ -348,7 +359,7 @@
           <a href="mailto:sheenery_abendan@dlsu.edu.ph" class="contact-email">
             sheenery_abendan@dlsu.edu.ph
           </a>
-          <a href="https://github.com/AshleyAbendan" target="_blank" class="contact-github">
+          <a href="https://github.com/AshleyAbendan" target="_blank" rel="noopener noreferrer" class="contact-github">
             GitHub ↗
           </a>
         </div>
@@ -360,16 +371,5 @@
     <p>© 2026 Sheenery Studios</p>
   </footer>
 
-  <div class="video-modal" id="videoModal">
-    <div class="video-backdrop"></div>
-    <div class="video-content">
-      <span class="video-close">&times;</span>
-      <video id="projectVideo" controls>
-        <source src="" type="video/webm">
-      </video>
-    </div>
-  </div>
-
- 
 </body>
 </html>
